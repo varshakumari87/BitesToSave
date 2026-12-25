@@ -1,0 +1,292 @@
+
+/* =========================================
+   BITESTOSAVE — NGO LOCATION MAP
+========================================= */
+
+.ngo-map-wrapper {
+    width: 100%;
+    padding: 22px;
+    margin-top: 22px;
+    overflow: hidden;
+    border: 1px solid #e6ece3;
+    border-radius: 16px;
+    background: #fffefa;
+    font-family: "DM Sans", Arial, sans-serif;
+}
+
+/* HEADER */
+
+.ngo-map-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 17px;
+}
+
+.ngo-map-heading h3 {
+    margin: 0 0 7px;
+    color: #193d2a;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.ngo-map-heading p {
+    margin: 0;
+    color: #849084;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* CURRENT LOCATION BUTTON */
+
+.ngo-map-current-btn {
+    flex-shrink: 0;
+    padding: 11px 15px;
+    border: 1px solid #d7e5d3;
+    border-radius: 9px;
+    background: #f1f6ed;
+    color: #315d3d;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.ngo-map-current-btn:hover {
+    border-color: #315d3d;
+    background: #315d3d;
+    color: #fff;
+}
+
+.ngo-map-current-btn:focus-visible {
+    outline: 3px solid rgba(91, 133, 91, 0.25);
+    outline-offset: 3px;
+}
+
+/* LEAFLET MAP */
+
+.ngo-leaflet-map {
+    width: 100%;
+    height: 390px;
+    z-index: 1;
+    overflow: hidden;
+    border: 1px solid #e0e8dc;
+    border-radius: 12px;
+    background: #edf2e9;
+}
+
+/* CUSTOM MARKER */
+
+.ngo-map-marker {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+}
+
+.ngo-map-marker-inner {
+    position: relative;
+    width: 19px;
+    height: 19px;
+    border: 4px solid #fff;
+    border-radius: 50%;
+    background: #315d3d;
+    box-shadow: 0 2px 9px rgba(25, 61, 42, 0.35);
+}
+
+.ngo-map-marker-inner::after {
+    position: absolute;
+    inset: -7px;
+    border: 1px solid rgba(49, 93, 61, 0.3);
+    border-radius: 50%;
+    content: "";
+}
+
+/* COORDINATES */
+
+.ngo-map-coordinates {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 13px 15px;
+    margin-top: 13px;
+    border: 1px solid #e5ece1;
+    border-radius: 9px;
+    background: #f6f9f3;
+}
+
+.ngo-map-coordinates span {
+    padding: 7px 10px;
+    border-radius: 6px;
+    background: #eaf1e6;
+    color: #426747;
+    font-size: 11px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .ngo-map-wrapper {
+        padding: 15px;
+        border-radius: 13px;
+    }
+
+    .ngo-map-heading {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .ngo-map-heading h3 {
+        font-size: 21px;
+    }
+
+    .ngo-map-current-btn {
+        width: 100%;
+    }
+
+    .ngo-leaflet-map {
+        height: 300px;
+    }
+
+    .ngo-map-coordinates {
+        flex-direction: column;
+        gap: 7px;
+    }
+}
+.ngo-map-wrapper {
+    width: 100%;
+    padding: 22px;
+    margin-top: 22px;
+    overflow: hidden;
+    border: 1px solid #e6ece3;
+    border-radius: 16px;
+    background: #fffefa;
+    font-family: "DM Sans", Arial, sans-serif;
+}
+
+.ngo-map-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 17px;
+}
+
+.ngo-map-heading h3 {
+    margin: 0 0 7px;
+    color: #193d2a;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 23px;
+}
+
+.ngo-map-heading p {
+    margin: 0;
+    color: #849084;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.ngo-map-current-btn {
+    flex-shrink: 0;
+    padding: 11px 15px;
+    border: 1px solid #d7e5d3;
+    border-radius: 9px;
+    background: #f1f6ed;
+    color: #315d3d;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.ngo-map-current-btn:hover {
+    background: #315d3d;
+    color: white;
+}
+
+.ngo-leaflet-map {
+    width: 100%;
+    height: 390px;
+    z-index: 1;
+    overflow: hidden;
+    border: 1px solid #e0e8dc;
+    border-radius: 12px;
+    background: #edf2e9;
+}
+
+.ngo-map-marker {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+}
+
+.ngo-map-marker-inner {
+    position: relative;
+    width: 19px;
+    height: 19px;
+    border: 4px solid white;
+    border-radius: 50%;
+    background: #315d3d;
+    box-shadow: 0 2px 9px rgba(25, 61, 42, 0.35);
+}
+
+.ngo-map-marker-inner::after {
+    position: absolute;
+    inset: -7px;
+    border: 1px solid rgba(49, 93, 61, 0.3);
+    border-radius: 50%;
+    content: "";
+}
+
+.ngo-map-coordinates {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 13px 15px;
+    margin-top: 13px;
+    border: 1px solid #e5ece1;
+    border-radius: 9px;
+    background: #f6f9f3;
+}
+
+.ngo-map-coordinates span {
+    padding: 7px 10px;
+    border-radius: 6px;
+    background: #eaf1e6;
+    color: #426747;
+    font-size: 11px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 600px) {
+    .ngo-map-wrapper {
+        padding: 15px;
+    }
+
+    .ngo-map-heading {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .ngo-map-current-btn {
+        width: 100%;
+    }
+
+    .ngo-leaflet-map {
+        height: 300px;
+    }
+
+    .ngo-map-coordinates {
+        flex-direction: column;
+        gap: 7px;
+    }
+}

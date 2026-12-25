@@ -1,0 +1,700 @@
+
+/* ==========================================
+   BITESTOSAVE - REQUEST HISTORY
+   Premium Editorial Food-Tech Design
+========================================== */
+
+.bt-history-page {
+    min-height: 100vh;
+    background: #f7f7f1;
+    color: #263b2e;
+    font-family: "DM Sans", Arial, sans-serif;
+}
+
+/* NAVIGATION */
+
+.bt-history-nav {
+    min-height: 76px;
+    padding: 14px 7%;
+    background: #fffefa;
+    border-bottom: 1px solid #e9ede5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.bt-history-logo {
+    color: #214b32;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    white-space: nowrap;
+}
+
+.bt-history-logo span {
+    margin-right: 7px;
+}
+
+.bt-history-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.bt-history-nav-links a {
+    color: #657568;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.bt-history-nav-links a:hover,
+.bt-history-nav-links a.active {
+    color: #285b38;
+}
+
+.bt-history-nav-links a.active {
+    position: relative;
+}
+
+.bt-history-nav-links a.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -9px;
+    height: 2px;
+    background: #54835a;
+    border-radius: 5px;
+}
+
+.bt-history-nav-links button {
+    padding: 10px 17px;
+    border: 1px solid #dce7dc;
+    border-radius: 9px;
+    background: #f1f6ef;
+    color: #315a3b;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.bt-history-nav-links button:hover {
+    background: #e4eee2;
+}
+
+/* MAIN CONTAINER */
+
+.bt-history-container {
+    width: min(1180px, 86%);
+    margin: 0 auto;
+    padding: 48px 0 65px;
+}
+
+/* HERO */
+
+.bt-history-hero {
+    min-height: 205px;
+    padding: 38px 45px;
+    border-radius: 20px;
+    background: #e9f0e5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.bt-history-eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #66836a;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.bt-history-hero h1 {
+    margin: 0 0 12px;
+    color: #21452e;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(32px, 4vw, 43px);
+    line-height: 1.2;
+}
+
+.bt-history-hero p {
+    max-width: 550px;
+    margin: 0;
+    color: #6b7d6c;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.bt-history-refresh {
+    min-width: 125px;
+    padding: 12px 18px;
+    border: 1px solid #cbdcc7;
+    border-radius: 9px;
+    background: #fffefa;
+    color: #315b3b;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.bt-history-refresh span {
+    margin-right: 7px;
+    font-size: 17px;
+}
+
+.bt-history-refresh:hover:not(:disabled) {
+    background: #f0f6ed;
+}
+
+.bt-history-refresh:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* SUMMARY STATS */
+
+.bt-history-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 17px;
+    margin-bottom: 38px;
+}
+
+.bt-history-stat {
+    min-height: 112px;
+    padding: 21px;
+    background: #fffefa;
+    border: 1px solid #e9ede5;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 6px 20px rgba(38, 59, 46, 0.035);
+}
+
+.bt-history-stat-icon {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: #edf3e9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+}
+
+.bt-history-stat h3 {
+    margin: 0 0 5px;
+    color: #285438;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.bt-history-stat p {
+    margin: 0;
+    color: #829083;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* REQUEST CONTENT */
+
+.bt-history-content {
+    margin-top: 15px;
+}
+
+.bt-history-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 21px;
+}
+
+.bt-history-section-heading h2 {
+    margin: 0 0 7px;
+    color: #294a32;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 27px;
+}
+
+.bt-history-section-heading p {
+    margin: 0;
+    color: #829083;
+    font-size: 13px;
+}
+
+.bt-history-total {
+    padding: 8px 13px;
+    border-radius: 20px;
+    background: #e9f0e5;
+    color: #496d4d;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* FILTERS */
+
+.bt-history-filters {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.bt-history-filters button {
+    padding: 10px 14px;
+    border: 1px solid #e1e8de;
+    border-radius: 9px;
+    background: #fffefa;
+    color: #66776a;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.bt-history-filters button:hover {
+    border-color: #a9c4a5;
+    background: #f3f7f0;
+}
+
+.bt-history-filters button.active {
+    background: #285b38;
+    border-color: #285b38;
+    color: #fff;
+}
+
+.bt-history-filters button span {
+    display: inline-flex;
+    min-width: 21px;
+    height: 21px;
+    align-items: center;
+    justify-content: center;
+    margin-left: 7px;
+    padding: 0 5px;
+    border-radius: 20px;
+    background: rgba(120, 145, 117, 0.13);
+    font-size: 10px;
+}
+
+.bt-history-filters button.active span {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* REQUEST GRID */
+
+.bt-history-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.bt-history-card {
+    min-width: 0;
+    padding: 23px;
+    border: 1px solid #e8ede4;
+    border-radius: 16px;
+    background: #fffefa;
+    box-shadow: 0 7px 24px rgba(38, 59, 46, 0.035);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bt-history-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(38, 59, 46, 0.075);
+}
+
+.bt-history-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 17px;
+}
+
+.bt-history-food-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 13px;
+    background: #edf3e9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+}
+
+/* STATUS BADGES */
+
+.bt-history-status {
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+}
+
+.bt-history-status.pending {
+    background: #fff4df;
+    color: #a16d19;
+}
+
+.bt-history-status.approved {
+    background: #e7f2e6;
+    color: #387247;
+}
+
+.bt-history-status.completed {
+    background: #e9eefb;
+    color: #4b649b;
+}
+
+.bt-history-status.rejected {
+    background: #fcebea;
+    color: #ae4b43;
+}
+
+/* FOOD DETAILS */
+
+.bt-history-card h3 {
+    margin: 0 0 6px;
+    color: #2d4934;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 22px;
+    overflow-wrap: anywhere;
+}
+
+.bt-history-food-type {
+    display: inline-block;
+    color: #789078;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.bt-history-description {
+    margin: 14px 0;
+    color: #7b897d;
+    font-size: 12px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.bt-history-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    padding: 18px 0;
+    margin-top: 15px;
+    border-top: 1px solid #edf0e9;
+    border-bottom: 1px solid #edf0e9;
+}
+
+.bt-history-details div {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.bt-history-details div span {
+    color: #89958a;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.bt-history-details div strong {
+    color: #3c5541;
+    font-size: 12px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+/* STATUS MESSAGE */
+
+.bt-history-status-message {
+    margin-top: 16px;
+    padding: 12px 14px;
+    border-radius: 9px;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.bt-history-status-message.pending {
+    background: #fff8e9;
+    color: #956c2d;
+}
+
+.bt-history-status-message.approved {
+    background: #eef6ec;
+    color: #397147;
+}
+
+.bt-history-status-message.completed {
+    background: #eef1fb;
+    color: #52699b;
+}
+
+.bt-history-status-message.rejected {
+    background: #fff0ed;
+    color: #a64d43;
+}
+
+/* LOADING AND EMPTY STATES */
+
+.bt-history-message {
+    min-height: 300px;
+    padding: 45px 25px;
+    border: 1px solid #e8ede4;
+    border-radius: 17px;
+    background: #fffefa;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.bt-history-message h2 {
+    margin: 15px 0 9px;
+    color: #294a32;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 25px;
+}
+
+.bt-history-message p {
+    max-width: 440px;
+    margin: 0;
+    color: #829083;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.bt-history-empty-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 19px;
+    background: #edf3e9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+/* LOADER */
+
+.bt-history-loader {
+    width: 39px;
+    height: 39px;
+    border: 4px solid #e5eddf;
+    border-top-color: #3b7547;
+    border-radius: 50%;
+    animation: bt-history-spin 0.8s linear infinite;
+}
+
+@keyframes bt-history-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ACTION BUTTON */
+
+.bt-history-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 22px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 9px;
+    background: #285b38;
+    color: #fff;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.bt-history-action:hover {
+    background: #1e472c;
+}
+
+/* FILTER EMPTY STATE */
+
+.bt-history-filter-empty {
+    padding: 35px 20px;
+    border: 1px dashed #d9e4d5;
+    border-radius: 13px;
+    background: #fbfcf8;
+    text-align: center;
+}
+
+.bt-history-filter-empty h3 {
+    margin: 0 0 8px;
+    color: #3b5940;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 20px;
+}
+
+.bt-history-filter-empty p {
+    margin: 0;
+    color: #859186;
+    font-size: 12px;
+}
+
+/* FOOTER */
+
+.bt-history-footer {
+    padding: 25px 15px;
+    border-top: 1px solid #e9ede5;
+    background: #fffefa;
+    text-align: center;
+}
+
+.bt-history-footer p {
+    margin: 0;
+    color: #899589;
+    font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+    .bt-history-container {
+        width: 90%;
+    }
+
+    .bt-history-nav {
+        padding: 14px 5%;
+    }
+
+    .bt-history-nav-links {
+        gap: 14px;
+    }
+
+    .bt-history-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .bt-history-nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .bt-history-nav-links {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 13px;
+    }
+
+    .bt-history-nav-links a {
+        font-size: 11px;
+    }
+
+    .bt-history-nav-links button {
+        padding: 8px 12px;
+        font-size: 11px;
+    }
+
+    .bt-history-hero {
+        padding: 28px 23px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .bt-history-refresh {
+        width: 100%;
+    }
+
+    .bt-history-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bt-history-section-heading h2 {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 480px) {
+    .bt-history-container {
+        width: 92%;
+        padding-top: 27px;
+    }
+
+    .bt-history-hero h1 {
+        font-size: 32px;
+    }
+
+    .bt-history-hero p {
+        font-size: 12px;
+    }
+
+    .bt-history-stats {
+        gap: 10px;
+    }
+
+    .bt-history-stat {
+        min-height: 90px;
+        padding: 13px;
+        gap: 10px;
+    }
+
+    .bt-history-stat-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 17px;
+    }
+
+    .bt-history-stat h3 {
+        font-size: 21px;
+    }
+
+    .bt-history-stat p {
+        font-size: 10px;
+    }
+
+    .bt-history-card {
+        padding: 18px;
+    }
+
+    .bt-history-details {
+        gap: 13px;
+    }
+
+    .bt-history-filters {
+        gap: 8px;
+    }
+
+    .bt-history-filters button {
+        padding: 9px 10px;
+        font-size: 10px;
+    }
+
+    .bt-history-section-heading {
+        align-items: flex-start;
+    }
+
+    .bt-history-total {
+        font-size: 10px;
+    }
+}

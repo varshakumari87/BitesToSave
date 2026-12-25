@@ -1,0 +1,205 @@
+
+/* =========================================
+   BITESTOSAVE — NGO DONATION MAP
+========================================= */
+
+.bt-donation-map-section {
+    width: 100%;
+    margin: 25px 0;
+    padding: 21px;
+    overflow: hidden;
+    border: 1px solid #e6ece3;
+    border-radius: 15px;
+    background: #fff;
+}
+
+/* MAP HEADER */
+
+.bt-donation-map-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 17px;
+}
+
+.bt-donation-map-heading > div > span {
+    color: #779078;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.bt-donation-map-heading h3 {
+    margin: 7px 0;
+    color: #193d2a;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.bt-donation-map-heading p {
+    margin: 0;
+    color: #849084;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.bt-donation-map-count {
+    flex-shrink: 0;
+    padding: 9px 12px;
+    border: 1px solid #dce8d8;
+    border-radius: 20px;
+    background: #f1f6ed;
+    color: #426747;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+/* MAP CONTAINER */
+
+.bt-donation-map {
+    width: 100%;
+    height: 370px;
+    z-index: 1;
+    overflow: hidden;
+    border: 1px solid #e1e8df;
+    border-radius: 12px;
+    background: #edf2e9;
+}
+
+/* CUSTOM MARKER */
+
+.donation-map-marker {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+}
+
+.donation-map-marker-inner {
+    position: relative;
+    width: 19px;
+    height: 19px;
+    border: 4px solid #fff;
+    border-radius: 50%;
+    background: #315d3d;
+    box-shadow: 0 2px 9px rgba(25, 61, 42, 0.35);
+    transition: transform 0.2s ease;
+}
+
+.donation-map-marker-inner::after {
+    position: absolute;
+    inset: -7px;
+    border: 1px solid rgba(49, 93, 61, 0.3);
+    border-radius: 50%;
+    content: "";
+}
+
+.donation-map-marker:hover .donation-map-marker-inner {
+    transform: scale(1.2);
+}
+
+/* LEAFLET POPUP */
+
+.bt-donation-map-section .leaflet-popup-content-wrapper {
+    border-radius: 11px;
+    box-shadow: 0 5px 22px rgba(28, 54, 34, 0.13);
+}
+
+.bt-donation-map-section .leaflet-popup-content {
+    min-width: 190px;
+    margin: 14px 16px;
+}
+
+.bt-donation-map-section .leaflet-popup-tip {
+    background: #fff;
+}
+
+.bt-donation-popup {
+    color: #526453;
+    font-family: "DM Sans", Arial, sans-serif;
+}
+
+.bt-donation-popup > strong {
+    display: block;
+    margin-bottom: 10px;
+    color: #193d2a;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 16px;
+}
+
+.bt-donation-popup p {
+    margin: 7px 0;
+    color: #718071;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* MAP NOTE */
+
+.bt-donation-map-note {
+    margin: 12px 2px 0;
+    color: #929b90;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+/* EMPTY MAP */
+
+.bt-donation-map-empty {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 34px 20px;
+    margin: 22px 0;
+    border: 1px dashed #dce6d8;
+    border-radius: 13px;
+    background: #f7faf5;
+    text-align: center;
+}
+
+.bt-donation-map-empty > span {
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.bt-donation-map-empty strong {
+    color: #315d3d;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 18px;
+}
+
+.bt-donation-map-empty p {
+    max-width: 360px;
+    margin: 8px 0 0;
+    color: #879287;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .bt-donation-map-section {
+        padding: 15px;
+    }
+
+    .bt-donation-map-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .bt-donation-map-heading h3 {
+        font-size: 21px;
+    }
+
+    .bt-donation-map {
+        height: 290px;
+    }
+
+    .bt-donation-map-count {
+        align-self: flex-start;
+    }
+}

@@ -1,0 +1,592 @@
+
+/* =========================================
+   BITESTOSAVE — NGO LOCATION PAGE
+========================================= */
+
+.ngo-location-page {
+    min-height: 100vh;
+    padding: 35px 6%;
+    background: #f6f7f1;
+    color: #193d2a;
+    font-family: "DM Sans", Arial, sans-serif;
+}
+
+.ngo-location-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* BACK BUTTON */
+
+.ngo-location-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 0;
+    margin-bottom: 25px;
+    border: none;
+    background: transparent;
+    color: #54705a;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.ngo-location-back:hover {
+    color: #193d2a;
+}
+
+.ngo-location-back span {
+    font-size: 19px;
+}
+
+/* HERO */
+
+.ngo-location-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    min-height: 245px;
+    padding: 38px 48px;
+    margin-bottom: 28px;
+    overflow: hidden;
+    border-radius: 18px;
+    background: #193d2a;
+    color: #fffefa;
+}
+
+.ngo-location-hero-content {
+    max-width: 580px;
+}
+
+.ngo-location-eyebrow,
+.ngo-location-step {
+    display: block;
+    margin-bottom: 12px;
+    color: #a9c5a5;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.ngo-location-hero h1 {
+    margin: 0;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(34px, 4vw, 49px);
+    font-weight: 500;
+    line-height: 1.14;
+}
+
+.ngo-location-hero h1 span {
+    color: #c4d9b8;
+    font-style: italic;
+}
+
+.ngo-location-hero-content p {
+    max-width: 490px;
+    margin: 17px 0 0;
+    color: #d1ded0;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* HERO ART */
+
+.ngo-location-hero-art {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    padding-right: 25px;
+}
+
+.ngo-location-art-circle {
+    display: flex;
+    width: 125px;
+    height: 125px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 50%;
+    background: rgba(255,255,255,0.08);
+    box-shadow: 0 0 0 15px rgba(255,255,255,0.035);
+}
+
+.ngo-location-art-circle span {
+    font-size: 49px;
+}
+
+.ngo-location-art-caption {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+}
+
+.ngo-location-art-caption span {
+    color: #a9c5a5;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.ngo-location-art-caption strong {
+    color: #fffefa;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* MAIN CARD */
+
+.ngo-location-card {
+    padding: 36px 40px;
+    border: 1px solid #e7ebe2;
+    border-radius: 17px;
+    background: #fffefa;
+    box-shadow: 0 8px 30px rgba(34, 60, 38, 0.045);
+}
+
+.ngo-location-card-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 27px;
+    border-bottom: 1px solid #edf0e9;
+}
+
+.ngo-location-card-heading .ngo-location-step,
+.ngo-location-section-heading .ngo-location-step {
+    color: #779274;
+}
+
+.ngo-location-card-heading h2,
+.ngo-location-section-heading h3 {
+    margin: 0;
+    color: #193d2a;
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 600;
+}
+
+.ngo-location-card-heading h2 {
+    font-size: 27px;
+}
+
+.ngo-location-card-heading p,
+.ngo-location-section-heading p {
+    margin: 8px 0 0;
+    color: #849084;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.ngo-location-pin-icon {
+    display: flex;
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: #edf3e9;
+    color: #315d3d;
+}
+
+.ngo-location-pin-icon span {
+    font-size: 30px;
+}
+
+/* ALERTS */
+
+.ngo-location-alert {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 14px 16px;
+    margin-top: 22px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.ngo-location-alert > span {
+    display: flex;
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.ngo-location-success {
+    border: 1px solid #d5e9d2;
+    background: #eff7ec;
+    color: #315d3d;
+}
+
+.ngo-location-success > span {
+    background: #d5e9d2;
+}
+
+.ngo-location-error {
+    border: 1px solid #f0d6d0;
+    background: #fff3f0;
+    color: #a33e31;
+}
+
+.ngo-location-error > span {
+    background: #f5dcd6;
+}
+
+/* FORM */
+
+.ngo-location-card form {
+    padding-top: 27px;
+}
+
+.ngo-location-form-section {
+    margin-bottom: 31px;
+}
+
+.ngo-location-form-section > label,
+.ngo-coordinate-field label {
+    display: block;
+    margin-bottom: 10px;
+    color: #294a32;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.ngo-required {
+    margin-left: 4px;
+    color: #bd6655;
+}
+
+.ngo-location-form-section textarea {
+    display: block;
+    width: 100%;
+    min-height: 105px;
+    padding: 15px 16px;
+    resize: vertical;
+    border: 1px solid #dfe7db;
+    border-radius: 10px;
+    outline: none;
+    background: #fff;
+    color: #294a32;
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.7;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.ngo-location-form-section textarea:focus,
+.ngo-coordinate-field input:focus {
+    border-color: #6e9471;
+    box-shadow: 0 0 0 3px rgba(83, 126, 85, 0.1);
+}
+
+.ngo-location-form-section textarea::placeholder,
+.ngo-coordinate-field input::placeholder {
+    color: #a5afa2;
+}
+
+.ngo-location-field-hint {
+    display: block;
+    margin-top: 9px;
+    color: #929c91;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+/* SECTION HEADINGS */
+
+.ngo-location-map-section,
+.ngo-location-coordinate-section {
+    margin-top: 34px;
+}
+
+.ngo-location-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 19px;
+}
+
+.ngo-location-section-heading .ngo-location-step {
+    margin-bottom: 8px;
+}
+
+.ngo-location-section-heading h3 {
+    font-size: 22px;
+}
+
+/* MAP LABEL */
+
+.ngo-map-live-label {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 11px;
+    border: 1px solid #e1ebdd;
+    border-radius: 30px;
+    background: #f5f8f2;
+    color: #58775b;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+}
+
+.ngo-map-live-label span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #6a9b68;
+}
+
+/* COORDINATES */
+
+.ngo-location-coordinate-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px;
+}
+
+.ngo-coordinate-field input {
+    width: 100%;
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid #dfe7db;
+    border-radius: 9px;
+    outline: none;
+    background: #fff;
+    color: #294a32;
+    font-family: inherit;
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* NOTE */
+
+.ngo-location-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 15px 17px;
+    margin-top: 25px;
+    border: 1px solid #e4ebdc;
+    border-radius: 10px;
+    background: #f6f8f1;
+}
+
+.ngo-location-note > span {
+    color: #668363;
+    font-size: 17px;
+}
+
+.ngo-location-note p {
+    margin: 0;
+    color: #687b68;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* FORM FOOTER */
+
+.ngo-location-form-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding-top: 26px;
+    margin-top: 25px;
+    border-top: 1px solid #edf0e9;
+}
+
+.ngo-location-form-footer button {
+    display: inline-flex;
+    min-height: 47px;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 0 23px;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.ngo-location-cancel {
+    border: 1px solid #dce5d8;
+    background: #fffefa;
+    color: #54705a;
+}
+
+.ngo-location-cancel:hover {
+    background: #f3f6ef;
+}
+
+.ngo-location-save {
+    border: 1px solid #193d2a;
+    background: #193d2a;
+    color: #fffefa;
+}
+
+.ngo-location-save:hover:not(:disabled) {
+    border-color: #315d3d;
+    background: #315d3d;
+    transform: translateY(-1px);
+}
+
+.ngo-location-save:disabled,
+.ngo-location-cancel:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.ngo-location-save > span:last-child {
+    font-size: 17px;
+}
+
+/* LOADING */
+
+.ngo-location-loading {
+    display: flex;
+    min-height: 75vh;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+    background: #f6f7f1;
+    color: #54705a;
+    font-size: 13px;
+}
+
+.ngo-loading-spinner,
+.ngo-button-spinner {
+    border: 3px solid #dce8d9;
+    border-top-color: #315d3d;
+    border-radius: 50%;
+    animation: ngo-spin 0.8s linear infinite;
+}
+
+.ngo-loading-spinner {
+    width: 35px;
+    height: 35px;
+}
+
+.ngo-button-spinner {
+    width: 15px;
+    height: 15px;
+    border-width: 2px;
+    border-color: rgba(255,255,255,0.35);
+    border-top-color: #fff;
+}
+
+@keyframes ngo-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* FOOTER NOTE */
+
+.ngo-location-footer-note {
+    margin: 23px 0 10px;
+    color: #879487;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 14px;
+    font-style: italic;
+    text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 760px) {
+    .ngo-location-page {
+        padding: 24px 4%;
+    }
+
+    .ngo-location-hero {
+        min-height: auto;
+        padding: 30px 27px;
+    }
+
+    .ngo-location-hero-art {
+        padding-right: 5px;
+    }
+
+    .ngo-location-art-circle {
+        width: 90px;
+        height: 90px;
+    }
+
+    .ngo-location-art-circle span {
+        font-size: 37px;
+    }
+
+    .ngo-location-card {
+        padding: 27px 24px;
+    }
+}
+
+@media (max-width: 560px) {
+    .ngo-location-page {
+        padding: 18px 14px;
+    }
+
+    .ngo-location-hero {
+        padding: 28px 23px;
+    }
+
+    .ngo-location-hero-art {
+        display: none;
+    }
+
+    .ngo-location-hero h1 {
+        font-size: 36px;
+    }
+
+    .ngo-location-card {
+        padding: 23px 17px;
+    }
+
+    .ngo-location-card-heading h2 {
+        font-size: 23px;
+    }
+
+    .ngo-location-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .ngo-location-coordinate-fields {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .ngo-location-form-footer {
+        flex-direction: column-reverse;
+    }
+
+    .ngo-location-form-footer button {
+        width: 100%;
+    }
+
+    .ngo-location-pin-icon {
+        width: 43px;
+        height: 43px;
+    }
+}
